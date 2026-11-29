@@ -45,7 +45,19 @@
               <summary>TẬP 3 đóng cuốn ngày 28/11/2026: 80 chương (2019–2098), bìa gốc của tác giả. Đợt test cơ chế C3, QA/QS tuyến TTS ký đạt (hồ sơ HS-QA-TTS-20261128-F). Bản biên tập thuần Việt của nhà, giọng cổ phong phương Đông. File lưu trên Google Drive của Cậu.</summary>
               <link rel="http://opds-spec.org/acquisition" href="https://drive.google.com/uc?export=download&amp;id=12fTjcQpkFnyIMlFXtMmU8G5LkSEKGbLA" type="application/epub+zip"/>
       </entry>
-      
+
+      <entry>
+              <title>Xích Tâm Tuần Thiên — TẬP 4 (Chương 2099–2198, bản nhà)</title>
+              <id>urn:thu-vien-cua-cau:xich-tam-tap-4</id>
+              <updated>2026-11-29T03:30:00Z</updated>
+              <author>
+                        <name>Tình Hà Dĩ Thậm</name>
+              </author>
+              <dc:language>vi</dc:language>
+              <summary>TẬP 4 đóng cuốn ngày 29/11/2026 theo quy cách mới 100 chương/tập: 100 chương (2099–2198), bìa gốc của tác giả. 5 đợt đã ký QA/QS tuyến TTS (hồ sơ HS-QA-TTS-20261128-K · -L · -M · -N · -O). Bản biên tập thuần Việt của nhà, giọng cổ phong phương Đông. File lưu trên Google Drive của Cậu.</summary>
+              <link rel="http://opds-spec.org/acquisition" href="https://drive.google.com/uc?export=download&amp;id=1Vt0cvjWOsdK_gGeZcH0EGuRjivPxYRta" type="application/epub+zip"/>
+      </entry>
+
       <entry>
     <title>Phong Khởi Lũng Tây — TRỌN BỘ (bản biên tập thuần Việt, có bìa)</title>
     <id>urn:thu-vien-cua-cau:phong-khoi-lung-tay-full</id>
